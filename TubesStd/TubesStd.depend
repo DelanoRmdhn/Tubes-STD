@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1765399909 source:c:\users\user\documents\kuliah sem 3\struktur data\praktikum\tubes\tubesstd\tree.cpp
+	"tree.h"
+	<cstdlib>
+	<ctime>
+
+1765399899 c:\users\user\documents\kuliah sem 3\struktur data\praktikum\tubes\tubesstd\tree.h
+	<iostream>
+	<string>
+
